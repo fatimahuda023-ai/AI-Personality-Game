@@ -1,0 +1,98 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #e3f2fd, #fce4ec);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: all 0.4s ease;
+  padding: 20px;
+}
+
+.container {
+  width: 90%;
+  max-width: 850px;
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 10px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #43a047;
+}
+
+.hidden {
+  display: none;
+}
+
+#question {
+  font-size: 1.4rem;
+  margin: 25px 0;
+  font-weight: 500;
+}
+
+.options button {
+  width: 150px;
+  font-size: 1.1rem;
+}
+
+#progress {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 10px;
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🌙 Dark Theme */
+body.dark {
+  background: linear-gradient(to right, #0d1117, #1e1e1e);
+  color: #f0f0f0;
+}
+
+body.dark .container {
+  background: #161b22;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+}
+
+body.dark .btn {
+  background: #2196f3;
+}
+
+body.dark .btn:hover {
+  background: #1976d2;
+}

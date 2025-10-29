@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🕵️‍♀️ AI Personality Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕵️‍♀️ AI Personality Guessing Game</h1>
+            <p>Answer honestly, and let AI guess your personality type!</p>
+            <button id="theme-toggle">🌙 Dark Mode</button>
+        </header>
+
+        <div id="game">
+            <div id="question-box">
+                <h2 id="question">Press Start to Begin</h2>
+                <div class="buttons">
+                    <button id="yes-btn">Yes</button>
+                    <button id="no-btn">No</button>
+                </div>
+            </div>
+
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <button id="start-btn">▶ Start Game</button>
+        </div>
+
+        <div id="result" class="hidden">
+            <h2 id="personality-type"></h2>
+            <p id="personality-description"></p>
+            <p id="score-display"></p>
+            <button id="restart-btn">🔄 Restart</button>
+        </div>
+    </div>
+
+    <!-- Sounds -->
+    <audio id="click-sound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_87f4db28e2.mp3?filename=click-124467.mp3"></audio>
+    <audio id="result-sound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_2b8cfb04e8.mp3?filename=success-1-6297.mp3"></audio>
+    <audio id="bg-music" src="https://cdn.pixabay.com/download/audio/2022/11/10/audio_43dd1d63b4.mp3?filename=soft-piano-music-12425.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
